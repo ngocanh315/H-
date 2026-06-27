@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Đầu Tiên Của Tôi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Chào mừng đến với trang web của Xin Chào!</h1>
+        <p>Đây là trang web đầu tiên do chính tay tôi lập trình.</p>
+    </header>
+
+    <main>
+        <section class="about">
+            <h2>Giới thiệu về tôi</h2>
+            <p>Tôi là một người đam mê công nghệ và đang học cách tự làm web từ con số 0. Mục tiêu của tôi là làm chủ HTML, CSS và JavaScript.</p>
+        </section>
+
+        <section class="hobbies">
+            <h2>Sở thích của tôi</h2>
+            <ul>
+                <li>Đọc sách công nghệ</li>
+                <li>Học lập trình web</li>
+                <li>Nghe nhạc và uống cà phê</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Trang web được tạo bởi Tôi.</p>
+    </footer>
+
+</body>
+</html>
